@@ -1,0 +1,6 @@
+{
+  "name": "Tree Plantation Tracker",
+  "description": "Digital campus tree register to track planted trees, map campus locations, monitor survival status, and manage dated tree-care activities.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
